@@ -1,0 +1,3578 @@
+{
+  "date": "2026-12-02",
+  "engine": "1.13.1",
+  "method": "Installed librime DLL, isolated user directory; no personal userdb or sync. General assertions require expected candidate within first 100, not first rank. Comments and tone preedit checked where specified.",
+  "cases": [
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc",
+      "tone": false,
+      "emoji": false,
+      "expected": "你好",
+      "preedit": "nihc",
+      "first_candidate": "你好",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vsgo",
+      "tone": false,
+      "emoji": false,
+      "expected": "中国",
+      "preedit": "vsgo",
+      "first_candidate": "中国",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "woxihrvsgo",
+      "tone": false,
+      "emoji": false,
+      "expected": "我喜欢中国",
+      "preedit": "woxihrvsgo",
+      "first_candidate": "我喜欢中国",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "pisa",
+      "tone": false,
+      "emoji": false,
+      "expected": "披萨",
+      "preedit": "pisa",
+      "first_candidate": "披萨",
+      "matched_comment": "比(bǐ)萨",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uftu",
+      "tone": false,
+      "emoji": false,
+      "expected": "神荼",
+      "preedit": "uftu",
+      "first_candidate": "神图",
+      "matched_comment": "神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yulw",
+      "tone": false,
+      "emoji": false,
+      "expected": "郁垒",
+      "preedit": "yulw",
+      "first_candidate": "鱼类",
+      "matched_comment": "郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uftuyulw",
+      "tone": false,
+      "emoji": false,
+      "expected": "神荼郁垒",
+      "preedit": "uftuyulw",
+      "first_candidate": "神荼郁垒",
+      "matched_comment": "神荼(shū)郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yulwuftu",
+      "tone": false,
+      "emoji": false,
+      "expected": "郁垒神荼",
+      "preedit": "yulwuftu",
+      "first_candidate": "郁垒神荼",
+      "matched_comment": "郁垒(lǜ)神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vujn",
+      "tone": false,
+      "emoji": false,
+      "expected": "主角",
+      "preedit": "vujn",
+      "first_candidate": "主教",
+      "matched_comment": "zhǔ jué",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "jnse",
+      "tone": false,
+      "emoji": false,
+      "expected": "角色",
+      "preedit": "jnse",
+      "first_candidate": "校色",
+      "matched_comment": "jué sè",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "rqzh",
+      "tone": false,
+      "emoji": false,
+      "expected": "",
+      "preedit": "rqzh",
+      "first_candidate": "二〇二六年十二月二日",
+      "matched_comment": null,
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "rqen",
+      "tone": false,
+      "emoji": false,
+      "expected": "",
+      "preedit": "rqen",
+      "first_candidate": "2 December 2026",
+      "matched_comment": null,
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "U62fc",
+      "tone": false,
+      "emoji": false,
+      "expected": "拼",
+      "preedit": "U62fc",
+      "first_candidate": "拼",
+      "matched_comment": "U62fc",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uiui`b",
+      "tone": false,
+      "emoji": false,
+      "expected": "事实",
+      "preedit": "uiui`b",
+      "first_candidate": "事实",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc{bracketleft}",
+      "tone": false,
+      "emoji": false,
+      "expected": "你",
+      "preedit": "",
+      "first_candidate": null,
+      "matched_comment": null,
+      "commit": "你",
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc{bracketright}",
+      "tone": false,
+      "emoji": false,
+      "expected": "好",
+      "preedit": "",
+      "first_candidate": null,
+      "matched_comment": null,
+      "commit": "好",
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uijpuu",
+      "tone": false,
+      "emoji": false,
+      "expected": "世界书",
+      "preedit": "uijpuu",
+      "first_candidate": "世界树",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "tovu",
+      "tone": false,
+      "emoji": false,
+      "expected": "拓竹",
+      "preedit": "tovu",
+      "first_candidate": "拖住",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yrvj",
+      "tone": false,
+      "emoji": false,
+      "expected": "源站",
+      "preedit": "yrvj",
+      "first_candidate": "源站",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "ni;rx",
+      "tone": false,
+      "emoji": false,
+      "expected": "你",
+      "preedit": "ni;rx",
+      "first_candidate": "你",
+      "matched_comment": "(rx)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "Uumumu",
+      "tone": false,
+      "emoji": false,
+      "expected": "林",
+      "preedit": "xiàng xiāng",
+      "first_candidate": "相",
+      "matched_comment": "lín",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "=1+2*3",
+      "tone": false,
+      "emoji": false,
+      "expected": "7",
+      "preedit": "=1+2*3〔计算器〕",
+      "first_candidate": "7",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc",
+      "tone": true,
+      "emoji": false,
+      "expected": "你好",
+      "preedit": "nǐ hǎo",
+      "first_candidate": "你好",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vsgo",
+      "tone": true,
+      "emoji": false,
+      "expected": "中国",
+      "preedit": "zhōng guó",
+      "first_candidate": "中国",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "woxihrvsgo",
+      "tone": true,
+      "emoji": false,
+      "expected": "我喜欢中国",
+      "preedit": "wǒ xǐ huan zhōng guó",
+      "first_candidate": "我喜欢中国",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "pisa",
+      "tone": true,
+      "emoji": false,
+      "expected": "披萨",
+      "preedit": "pī sà",
+      "first_candidate": "披萨",
+      "matched_comment": "比(bǐ)萨",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uftu",
+      "tone": true,
+      "emoji": false,
+      "expected": "神荼",
+      "preedit": "shén tú",
+      "first_candidate": "神图",
+      "matched_comment": "神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yulw",
+      "tone": true,
+      "emoji": false,
+      "expected": "郁垒",
+      "preedit": "yú lèi",
+      "first_candidate": "鱼类",
+      "matched_comment": "郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uftuyulw",
+      "tone": true,
+      "emoji": false,
+      "expected": "神荼郁垒",
+      "preedit": "shen tu yu lei",
+      "first_candidate": "神荼郁垒",
+      "matched_comment": "神荼(shū)郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yulwuftu",
+      "tone": true,
+      "emoji": false,
+      "expected": "郁垒神荼",
+      "preedit": "yu lei shen tu",
+      "first_candidate": "郁垒神荼",
+      "matched_comment": "郁垒(lǜ)神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vujn",
+      "tone": true,
+      "emoji": false,
+      "expected": "主角",
+      "preedit": "zhǔ jiào",
+      "first_candidate": "主教",
+      "matched_comment": "zhǔ jué",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "jnse",
+      "tone": true,
+      "emoji": false,
+      "expected": "角色",
+      "preedit": "jiào sè",
+      "first_candidate": "校色",
+      "matched_comment": "jué sè",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "rqzh",
+      "tone": true,
+      "emoji": false,
+      "expected": "",
+      "preedit": "rqzh",
+      "first_candidate": "二〇二六年十二月二日",
+      "matched_comment": null,
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "rqen",
+      "tone": true,
+      "emoji": false,
+      "expected": "",
+      "preedit": "rqen",
+      "first_candidate": "2 December 2026",
+      "matched_comment": null,
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "U62fc",
+      "tone": true,
+      "emoji": false,
+      "expected": "拼",
+      "preedit": "U62fc",
+      "first_candidate": "拼",
+      "matched_comment": "U62fc",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uiui`b",
+      "tone": true,
+      "emoji": false,
+      "expected": "事实",
+      "preedit": "shì shí`b",
+      "first_candidate": "事实",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc{bracketleft}",
+      "tone": true,
+      "emoji": false,
+      "expected": "你",
+      "preedit": "",
+      "first_candidate": null,
+      "matched_comment": null,
+      "commit": "你",
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nihc{bracketright}",
+      "tone": true,
+      "emoji": false,
+      "expected": "好",
+      "preedit": "",
+      "first_candidate": null,
+      "matched_comment": null,
+      "commit": "好",
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uijpuu",
+      "tone": true,
+      "emoji": false,
+      "expected": "世界书",
+      "preedit": "shì jiè shù",
+      "first_candidate": "世界树",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "tovu",
+      "tone": true,
+      "emoji": false,
+      "expected": "拓竹",
+      "preedit": "tuō zhù",
+      "first_candidate": "拖住",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yrvj",
+      "tone": true,
+      "emoji": false,
+      "expected": "源站",
+      "preedit": "yuan zhan",
+      "first_candidate": "源站",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "ni;rx",
+      "tone": true,
+      "emoji": false,
+      "expected": "你",
+      "preedit": "nǐ;rx",
+      "first_candidate": "你",
+      "matched_comment": "(rx)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "Uumumu",
+      "tone": true,
+      "emoji": false,
+      "expected": "林",
+      "preedit": "xiàng xiāng",
+      "first_candidate": "相",
+      "matched_comment": "lín",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "=1+2*3",
+      "tone": true,
+      "emoji": false,
+      "expected": "7",
+      "preedit": "=1+2*3〔计算器〕",
+      "first_candidate": "7",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "nihao",
+      "tone": false,
+      "emoji": false,
+      "expected": "你好",
+      "preedit": "nihao",
+      "first_candidate": "你好",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "pisa",
+      "tone": false,
+      "emoji": false,
+      "expected": "披萨",
+      "preedit": "pisa",
+      "first_candidate": "披萨",
+      "matched_comment": "比(bǐ)萨",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shentu",
+      "tone": false,
+      "emoji": false,
+      "expected": "神荼",
+      "preedit": "shentu",
+      "first_candidate": "神图",
+      "matched_comment": "神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shentuyulei",
+      "tone": false,
+      "emoji": false,
+      "expected": "神荼郁垒",
+      "preedit": "shentuyulei",
+      "first_candidate": "神荼郁垒",
+      "matched_comment": "神荼(shū)郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "U62fc",
+      "tone": false,
+      "emoji": false,
+      "expected": "拼",
+      "preedit": "U62fc",
+      "first_candidate": "拼",
+      "matched_comment": "U62fc",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "umumu",
+      "tone": false,
+      "emoji": false,
+      "expected": "林",
+      "preedit": "xiàng xiāng",
+      "first_candidate": "相",
+      "matched_comment": "lín",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "nihao",
+      "tone": true,
+      "emoji": false,
+      "expected": "你好",
+      "preedit": "nǐ hǎo",
+      "first_candidate": "你好",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "pisa",
+      "tone": true,
+      "emoji": false,
+      "expected": "披萨",
+      "preedit": "pī sà",
+      "first_candidate": "披萨",
+      "matched_comment": "比(bǐ)萨",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shentu",
+      "tone": true,
+      "emoji": false,
+      "expected": "神荼",
+      "preedit": "shén tú",
+      "first_candidate": "神图",
+      "matched_comment": "神荼(shū)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shentuyulei",
+      "tone": true,
+      "emoji": false,
+      "expected": "神荼郁垒",
+      "preedit": "shen tu yu lei",
+      "first_candidate": "神荼郁垒",
+      "matched_comment": "神荼(shū)郁垒(lǜ)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "U62fc",
+      "tone": true,
+      "emoji": false,
+      "expected": "拼",
+      "preedit": "U62fc",
+      "first_candidate": "拼",
+      "matched_comment": "U62fc",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "umumu",
+      "tone": true,
+      "emoji": false,
+      "expected": "林",
+      "preedit": "xiàng xiāng",
+      "first_candidate": "相",
+      "matched_comment": "lín",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "clementine",
+      "tone": false,
+      "emoji": false,
+      "expected": "clementine",
+      "preedit": "clementine",
+      "first_candidate": "clementine",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "confuses",
+      "tone": false,
+      "emoji": false,
+      "expected": "confuses",
+      "preedit": "confuses",
+      "first_candidate": "confuses",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "misnomer",
+      "tone": false,
+      "emoji": false,
+      "expected": "misnomer",
+      "preedit": "misnomer",
+      "first_candidate": "misnomer",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "spud",
+      "tone": false,
+      "emoji": false,
+      "expected": "spud",
+      "preedit": "spud",
+      "first_candidate": "spud",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "squiggle",
+      "tone": false,
+      "emoji": false,
+      "expected": "squiggle",
+      "preedit": "squiggle",
+      "first_candidate": "squiggle",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "xqxi",
+      "tone": false,
+      "emoji": true,
+      "expected": "休息",
+      "preedit": "xqxi",
+      "first_candidate": "休息",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "hsgr",
+      "tone": false,
+      "emoji": true,
+      "expected": "🦩",
+      "preedit": "hsgr",
+      "first_candidate": "宏观",
+      "matched_comment": "〔红鹳〕",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "wfqr",
+      "tone": false,
+      "emoji": true,
+      "expected": "♨️",
+      "preedit": "wfqr",
+      "first_candidate": "温泉",
+      "matched_comment": "〔温泉〕",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "xqxi",
+      "tone": true,
+      "emoji": true,
+      "expected": "休息",
+      "preedit": "xiū xi",
+      "first_candidate": "休息",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "hsgr",
+      "tone": true,
+      "emoji": true,
+      "expected": "🦩",
+      "preedit": "hóng guān",
+      "first_candidate": "宏观",
+      "matched_comment": "〔红鹳〕",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "wfqr",
+      "tone": true,
+      "emoji": true,
+      "expected": "♨️",
+      "preedit": "wēn quán",
+      "first_candidate": "温泉",
+      "matched_comment": "〔温泉〕",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uvmo",
+      "tone": false,
+      "emoji": false,
+      "expected": "水磨",
+      "preedit": "uvmo",
+      "first_candidate": "水墨",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "tmse",
+      "tone": false,
+      "emoji": false,
+      "expected": "填塞",
+      "preedit": "tmse",
+      "first_candidate": "天色",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yzyi",
+      "tone": false,
+      "emoji": false,
+      "expected": "犹疑",
+      "preedit": "yzyi",
+      "first_candidate": "有一",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "zomu",
+      "tone": false,
+      "emoji": false,
+      "expected": "柞木",
+      "preedit": "zomu",
+      "first_candidate": "柞木",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "jxpkao",
+      "tone": false,
+      "emoji": false,
+      "expected": "贾平凹",
+      "preedit": "jxpkao",
+      "first_candidate": "贾平凹",
+      "matched_comment": "贾平凹(wā)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "dawjma",
+      "tone": false,
+      "emoji": false,
+      "expected": "大宛马",
+      "preedit": "dawjma",
+      "first_candidate": "大宛马",
+      "matched_comment": "大宛(yuān)马",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "uvmo",
+      "tone": true,
+      "emoji": false,
+      "expected": "水磨",
+      "preedit": "shuǐ mò",
+      "first_candidate": "水墨",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "tmse",
+      "tone": true,
+      "emoji": false,
+      "expected": "填塞",
+      "preedit": "tiān sè",
+      "first_candidate": "天色",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yzyi",
+      "tone": true,
+      "emoji": false,
+      "expected": "犹疑",
+      "preedit": "yǒu yī",
+      "first_candidate": "有一",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "zomu",
+      "tone": true,
+      "emoji": false,
+      "expected": "柞木",
+      "preedit": "zuò mù",
+      "first_candidate": "柞木",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "jxpkao",
+      "tone": true,
+      "emoji": false,
+      "expected": "贾平凹",
+      "preedit": "jiǎ píng āo",
+      "first_candidate": "贾平凹",
+      "matched_comment": "贾平凹(wā)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "dawjma",
+      "tone": true,
+      "emoji": false,
+      "expected": "大宛马",
+      "preedit": "dà wǎn mǎ",
+      "first_candidate": "大宛马",
+      "matched_comment": "大宛(yuān)马",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shuimo",
+      "tone": false,
+      "emoji": false,
+      "expected": "水磨",
+      "preedit": "shuimo",
+      "first_candidate": "水墨",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "tianse",
+      "tone": false,
+      "emoji": false,
+      "expected": "填塞",
+      "preedit": "tianse",
+      "first_candidate": "天色",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "youyi",
+      "tone": false,
+      "emoji": false,
+      "expected": "犹疑",
+      "preedit": "youyi",
+      "first_candidate": "有一",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zuomu",
+      "tone": false,
+      "emoji": false,
+      "expected": "柞木",
+      "preedit": "zuomu",
+      "first_candidate": "柞木",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "jiapingao",
+      "tone": false,
+      "emoji": false,
+      "expected": "贾平凹",
+      "preedit": "jiapingao",
+      "first_candidate": "贾平凹",
+      "matched_comment": "贾平凹(wā)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "dawanma",
+      "tone": false,
+      "emoji": false,
+      "expected": "大宛马",
+      "preedit": "dawanma",
+      "first_candidate": "大宛马",
+      "matched_comment": "大宛(yuān)马",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "shuimo",
+      "tone": true,
+      "emoji": false,
+      "expected": "水磨",
+      "preedit": "shuǐ mò",
+      "first_candidate": "水墨",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "tianse",
+      "tone": true,
+      "emoji": false,
+      "expected": "填塞",
+      "preedit": "tiān sè",
+      "first_candidate": "天色",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "youyi",
+      "tone": true,
+      "emoji": false,
+      "expected": "犹疑",
+      "preedit": "yǒu yī",
+      "first_candidate": "有一",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zuomu",
+      "tone": true,
+      "emoji": false,
+      "expected": "柞木",
+      "preedit": "zuò mù",
+      "first_candidate": "柞木",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "jiapingao",
+      "tone": true,
+      "emoji": false,
+      "expected": "贾平凹",
+      "preedit": "jiǎ píng āo",
+      "first_candidate": "贾平凹",
+      "matched_comment": "贾平凹(wā)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "dawanma",
+      "tone": true,
+      "emoji": false,
+      "expected": "大宛马",
+      "preedit": "dà wǎn mǎ",
+      "first_candidate": "大宛马",
+      "matched_comment": "大宛(yuān)马",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "anglophone",
+      "tone": false,
+      "emoji": false,
+      "expected": "anglophone",
+      "preedit": "anglophone",
+      "first_candidate": "anglophone",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "calico",
+      "tone": false,
+      "emoji": false,
+      "expected": "calico",
+      "preedit": "calico",
+      "first_candidate": "calico",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "demarcation",
+      "tone": false,
+      "emoji": false,
+      "expected": "demarcation",
+      "preedit": "demarcation",
+      "first_candidate": "demarcation",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "phoneme",
+      "tone": false,
+      "emoji": false,
+      "expected": "phoneme",
+      "preedit": "phoneme",
+      "first_candidate": "phoneme",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "trombone",
+      "tone": false,
+      "emoji": false,
+      "expected": "trombone",
+      "preedit": "trombone",
+      "first_candidate": "trombone",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "GTAsix",
+      "tone": false,
+      "emoji": false,
+      "expected": "GTA6",
+      "preedit": "GTAsix",
+      "first_candidate": "GTA6",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "ApplePencilPro",
+      "tone": false,
+      "emoji": false,
+      "expected": "Apple Pencil Pro",
+      "preedit": "ApplePencilPro",
+      "first_candidate": "Apple Pencil Pro",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "tulk",
+      "tone": false,
+      "emoji": false,
+      "expected": "图灵",
+      "preedit": "tulk",
+      "first_candidate": "图灵",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "tuling",
+      "tone": false,
+      "emoji": false,
+      "expected": "图灵",
+      "preedit": "tuling",
+      "first_candidate": "图灵",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vzjply",
+      "tone": true,
+      "emoji": false,
+      "expected": "周杰伦",
+      "preedit": "zhōu jié lún",
+      "first_candidate": "周杰伦",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zhoujielun",
+      "tone": true,
+      "emoji": false,
+      "expected": "周杰伦",
+      "preedit": "zhōu jié lún",
+      "first_candidate": "周杰伦",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "lqdehx",
+      "tone": false,
+      "emoji": false,
+      "expected": "刘德华",
+      "preedit": "lqdehx",
+      "first_candidate": "刘德华",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "liudehua",
+      "tone": false,
+      "emoji": false,
+      "expected": "刘德华",
+      "preedit": "liudehua",
+      "first_candidate": "刘德华",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "whhs",
+      "tone": false,
+      "emoji": false,
+      "expected": "王红",
+      "preedit": "whhs",
+      "first_candidate": "网红",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "wanghong",
+      "tone": false,
+      "emoji": false,
+      "expected": "王红",
+      "preedit": "wanghong",
+      "first_candidate": "网红",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "xuzilk",
+      "tone": false,
+      "emoji": false,
+      "expected": "徐子陵",
+      "preedit": "xuzilk",
+      "first_candidate": "徐子陵",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "xuziling",
+      "tone": false,
+      "emoji": false,
+      "expected": "徐子陵",
+      "preedit": "xuziling",
+      "first_candidate": "徐子陵",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yicixkhzvc",
+      "tone": false,
+      "emoji": false,
+      "expected": "一次性喉罩",
+      "preedit": "yicixkhzvc",
+      "first_candidate": "一次性喉罩",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yicixinghouzhao",
+      "tone": false,
+      "emoji": false,
+      "expected": "一次性喉罩",
+      "preedit": "yicixinghouzhao",
+      "first_candidate": "一次性喉罩",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yiyhhxtj",
+      "tone": true,
+      "emoji": false,
+      "expected": "一氧化碳",
+      "preedit": "yī yǎng huà tàn",
+      "first_candidate": "一氧化碳",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yiyanghuatan",
+      "tone": true,
+      "emoji": false,
+      "expected": "一氧化碳",
+      "preedit": "yī yǎng huà tàn",
+      "first_candidate": "一氧化碳",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vshxrfmbgshego",
+      "tone": false,
+      "emoji": false,
+      "expected": "中华人民共和国",
+      "preedit": "vshxrfmbgshego",
+      "first_candidate": "中华人民共和国",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zhonghuarenmingongheguo",
+      "tone": false,
+      "emoji": false,
+      "expected": "中华人民共和国",
+      "preedit": "zhonghuarenmingongheguo",
+      "first_candidate": "中华人民共和国",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "mitiya",
+      "tone": false,
+      "emoji": false,
+      "expected": "米提亚",
+      "preedit": "mitiya",
+      "first_candidate": "米提亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "mitiya",
+      "tone": false,
+      "emoji": false,
+      "expected": "米提亚",
+      "preedit": "mitiya",
+      "first_candidate": "米提亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "wwsina",
+      "tone": false,
+      "emoji": false,
+      "expected": "薇斯纳",
+      "preedit": "wwsina",
+      "first_candidate": "韦斯娜",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "weisina",
+      "tone": false,
+      "emoji": false,
+      "expected": "薇斯纳",
+      "preedit": "weisina",
+      "first_candidate": "韦斯娜",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "woyaniua",
+      "tone": false,
+      "emoji": false,
+      "expected": "沃雅妮莎",
+      "preedit": "woyaniua",
+      "first_candidate": "沃雅妮莎",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "woyanisha",
+      "tone": false,
+      "emoji": false,
+      "expected": "沃雅妮莎",
+      "preedit": "woyanisha",
+      "first_candidate": "沃雅妮莎",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "aoddta",
+      "tone": false,
+      "emoji": false,
+      "expected": "奥黛塔",
+      "preedit": "aoddta",
+      "first_candidate": "奥黛塔",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "aodaita",
+      "tone": false,
+      "emoji": false,
+      "expected": "奥黛塔",
+      "preedit": "aodaita",
+      "first_candidate": "奥黛塔",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "aaloxx",
+      "tone": false,
+      "emoji": false,
+      "expected": "阿罗夏",
+      "preedit": "aaloxx",
+      "first_candidate": "阿罗夏",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "aluoxia",
+      "tone": false,
+      "emoji": false,
+      "expected": "阿罗夏",
+      "preedit": "aluoxia",
+      "first_candidate": "阿罗夏",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "shdonp",
+      "tone": false,
+      "emoji": false,
+      "expected": "桑多涅",
+      "preedit": "shdonp",
+      "first_candidate": "桑多涅",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "sangduonie",
+      "tone": false,
+      "emoji": false,
+      "expected": "桑多涅",
+      "preedit": "sangduonie",
+      "first_candidate": "桑多涅",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "loen",
+      "tone": false,
+      "emoji": false,
+      "expected": "洛恩",
+      "preedit": "loen",
+      "first_candidate": "洛恩",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "luoen",
+      "tone": false,
+      "emoji": false,
+      "expected": "洛恩",
+      "preedit": "luoen",
+      "first_candidate": "洛恩",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nike",
+      "tone": false,
+      "emoji": false,
+      "expected": "尼可",
+      "preedit": "nike",
+      "first_candidate": "你可",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "nike",
+      "tone": false,
+      "emoji": false,
+      "expected": "尼可",
+      "preedit": "nike",
+      "first_candidate": "你可",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "bulyni",
+      "tone": false,
+      "emoji": false,
+      "expected": "布伦妮",
+      "preedit": "bulyni",
+      "first_candidate": "布伦妮",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "bulunni",
+      "tone": false,
+      "emoji": false,
+      "expected": "布伦妮",
+      "preedit": "bulunni",
+      "first_candidate": "布伦妮",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "lindya",
+      "tone": false,
+      "emoji": false,
+      "expected": "莉奈娅",
+      "preedit": "lindya",
+      "first_candidate": "莉奈娅",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "linaiya",
+      "tone": false,
+      "emoji": false,
+      "expected": "莉奈娅",
+      "preedit": "linaiya",
+      "first_candidate": "莉奈娅",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "faerjx",
+      "tone": false,
+      "emoji": false,
+      "expected": "法尔伽",
+      "preedit": "faerjx",
+      "first_candidate": "法尔伽",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "faerjia",
+      "tone": false,
+      "emoji": false,
+      "expected": "法尔伽",
+      "preedit": "faerjia",
+      "first_candidate": "法尔伽",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "zibd",
+      "tone": false,
+      "emoji": false,
+      "expected": "兹白",
+      "preedit": "zibd",
+      "first_candidate": "自白",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zibai",
+      "tone": false,
+      "emoji": false,
+      "expected": "兹白",
+      "preedit": "zibai",
+      "first_candidate": "直白",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yeloya",
+      "tone": false,
+      "emoji": false,
+      "expected": "叶洛亚",
+      "preedit": "yeloya",
+      "first_candidate": "叶洛亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yeluoya",
+      "tone": false,
+      "emoji": false,
+      "expected": "叶洛亚",
+      "preedit": "yeluoya",
+      "first_candidate": "叶洛亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "gelybiya",
+      "tone": false,
+      "emoji": false,
+      "expected": "哥伦比娅",
+      "preedit": "gelybiya",
+      "first_candidate": "哥伦比亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "gelunbiya",
+      "tone": false,
+      "emoji": false,
+      "expected": "哥伦比娅",
+      "preedit": "gelunbiya",
+      "first_candidate": "哥伦比亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yakeda",
+      "tone": false,
+      "emoji": false,
+      "expected": "雅珂达",
+      "preedit": "yakeda",
+      "first_candidate": "雅珂达",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yakeda",
+      "tone": false,
+      "emoji": false,
+      "expected": "雅珂达",
+      "preedit": "yakeda",
+      "first_candidate": "雅珂达",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "fwlbsi",
+      "tone": false,
+      "emoji": false,
+      "expected": "菲林斯",
+      "preedit": "fwlbsi",
+      "first_candidate": "菲林斯",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "feilinsi",
+      "tone": false,
+      "emoji": false,
+      "expected": "菲林斯",
+      "preedit": "feilinsi",
+      "first_candidate": "菲林斯",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "lawuma",
+      "tone": false,
+      "emoji": false,
+      "expected": "菈乌玛",
+      "preedit": "lawuma",
+      "first_candidate": "菈乌玛",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "lawuma",
+      "tone": false,
+      "emoji": false,
+      "expected": "菈乌玛",
+      "preedit": "lawuma",
+      "first_candidate": "菈乌玛",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yinpfu",
+      "tone": false,
+      "emoji": false,
+      "expected": "伊涅芙",
+      "preedit": "yinpfu",
+      "first_candidate": "伊涅芙",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yiniefu",
+      "tone": false,
+      "emoji": false,
+      "expected": "伊涅芙",
+      "preedit": "yiniefu",
+      "first_candidate": "伊涅芙",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "taliya",
+      "tone": false,
+      "emoji": false,
+      "expected": "塔利雅",
+      "preedit": "taliya",
+      "first_candidate": "塔利亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "taliya",
+      "tone": false,
+      "emoji": false,
+      "expected": "塔利雅",
+      "preedit": "taliya",
+      "first_candidate": "塔利亚",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "mgjmytrvxi",
+      "tone": false,
+      "emoji": false,
+      "expected": "梦见月瑞希",
+      "preedit": "mgjmytrvxi",
+      "first_candidate": "梦见月瑞希",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "mengjianyueruixi",
+      "tone": false,
+      "emoji": false,
+      "expected": "梦见月瑞希",
+      "preedit": "mengjianyueruixi",
+      "first_candidate": "梦见月瑞希",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nodekald",
+      "tone": false,
+      "emoji": false,
+      "expected": "挪德卡莱",
+      "preedit": "nodekald",
+      "first_candidate": "挪德卡莱",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "nuodekalai",
+      "tone": false,
+      "emoji": false,
+      "expected": "挪德卡莱",
+      "preedit": "nuodekalai",
+      "first_candidate": "挪德卡莱",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vids",
+      "tone": false,
+      "emoji": false,
+      "expected": "至冬",
+      "preedit": "vids",
+      "first_candidate": "制动",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zhidong",
+      "tone": false,
+      "emoji": false,
+      "expected": "至冬",
+      "preedit": "zhidong",
+      "first_candidate": "自动",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "bisd",
+      "tone": false,
+      "emoji": false,
+      "expected": "鼻塞",
+      "preedit": "bisd",
+      "first_candidate": "比赛",
+      "matched_comment": "鼻塞(sè)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "bisai",
+      "tone": false,
+      "emoji": false,
+      "expected": "鼻塞",
+      "preedit": "bisai",
+      "first_candidate": "比赛",
+      "matched_comment": "鼻塞(sè)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "bisd",
+      "tone": true,
+      "emoji": false,
+      "expected": "鼻塞",
+      "preedit": "bǐ sài",
+      "first_candidate": "比赛",
+      "matched_comment": "鼻塞(sè)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "bisai",
+      "tone": true,
+      "emoji": false,
+      "expected": "鼻塞",
+      "preedit": "bǐ sài",
+      "first_candidate": "比赛",
+      "matched_comment": "鼻塞(sè)",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nwmggu",
+      "tone": false,
+      "emoji": false,
+      "expected": "内蒙古",
+      "preedit": "nwmggu",
+      "first_candidate": "内蒙古",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "neimenggu",
+      "tone": false,
+      "emoji": false,
+      "expected": "内蒙古",
+      "preedit": "neimenggu",
+      "first_candidate": "内蒙古",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "nwmggu",
+      "tone": true,
+      "emoji": false,
+      "expected": "内蒙古",
+      "preedit": "nèi měng gǔ",
+      "first_candidate": "内蒙古",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "neimenggu",
+      "tone": true,
+      "emoji": false,
+      "expected": "内蒙古",
+      "preedit": "nèi měng gǔ",
+      "first_candidate": "内蒙古",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yixxjqds",
+      "tone": false,
+      "emoji": false,
+      "expected": "一下就懂",
+      "preedit": "yixxjqds",
+      "first_candidate": "一下就懂",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yixiajiudong",
+      "tone": false,
+      "emoji": false,
+      "expected": "一下就懂",
+      "preedit": "yixiajiudong",
+      "first_candidate": "一下就懂",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yixxjqds",
+      "tone": true,
+      "emoji": false,
+      "expected": "一下就懂",
+      "preedit": "yí xià jiù dǒng",
+      "first_candidate": "一下就懂",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yixiajiudong",
+      "tone": true,
+      "emoji": false,
+      "expected": "一下就懂",
+      "preedit": "yí xià jiù dǒng",
+      "first_candidate": "一下就懂",
+      "matched_comment": "🍡",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "WorkBuddy",
+      "tone": false,
+      "emoji": false,
+      "expected": "WorkBuddy",
+      "preedit": "WorkBuddy",
+      "first_candidate": "WorkBuddy",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "cardamom",
+      "tone": false,
+      "emoji": false,
+      "expected": "cardamom",
+      "preedit": "cardamom",
+      "first_candidate": "cardamom",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "cellulose",
+      "tone": false,
+      "emoji": false,
+      "expected": "cellulose",
+      "preedit": "cellulose",
+      "first_candidate": "cellulose",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "PyPI",
+      "tone": false,
+      "emoji": false,
+      "expected": "PyPI",
+      "preedit": "PyPI",
+      "first_candidate": "PyPI",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "ASN",
+      "tone": false,
+      "emoji": false,
+      "expected": "ASN",
+      "preedit": "ASN",
+      "first_candidate": "ASN",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "melt_eng",
+      "keys": "SHAtwofivesix",
+      "tone": false,
+      "emoji": false,
+      "expected": "SHA-256",
+      "preedit": "SHAtwofivesix",
+      "first_candidate": "SHA-256",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yiuhdm",
+      "tone": false,
+      "emoji": false,
+      "expected": "一上电",
+      "preedit": "yiuhdm",
+      "first_candidate": "一上电",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "vufgnjpo",
+      "tone": false,
+      "emoji": false,
+      "expected": "珠峰南坡",
+      "preedit": "vufgnjpo",
+      "first_candidate": "珠峰南坡",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "dkxx",
+      "tone": false,
+      "emoji": false,
+      "expected": "丁霞",
+      "preedit": "dkxx",
+      "first_candidate": "定下",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "xpjbjmli",
+      "tone": false,
+      "emoji": false,
+      "expected": "写进简历",
+      "preedit": "xpjbjmli",
+      "first_candidate": "写进简历",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "kzqlvgjidmhjji",
+      "tone": false,
+      "emoji": false,
+      "expected": "口腔正畸点焊机",
+      "preedit": "kzqlvgjidmhjji",
+      "first_candidate": "口腔正畸点焊机",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "qqfgvf",
+      "tone": false,
+      "emoji": false,
+      "expected": "丘枫镇",
+      "preedit": "qqfgvf",
+      "first_candidate": "丘枫镇",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yivichcs",
+      "tone": false,
+      "emoji": false,
+      "expected": "一之仓聪",
+      "preedit": "yivichcs",
+      "first_candidate": "一之仓聪",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "yiuhiejqhl",
+      "tone": false,
+      "emoji": false,
+      "expected": "一上车就慌",
+      "preedit": "yiuhiejqhl",
+      "first_candidate": "一上车就慌",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "double_pinyin_flypy",
+      "keys": "=sjx2(0,0,1,0,0,2.2e-10)",
+      "tone": false,
+      "emoji": false,
+      "expected": "1.1e-10",
+      "preedit": "=sjx2(0,0,1,0,0,2.2e-10)〔计算器〕",
+      "first_candidate": "1.1e-10",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yishangdian",
+      "tone": false,
+      "emoji": false,
+      "expected": "一上电",
+      "preedit": "yishangdian",
+      "first_candidate": "一上电",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "zhufengnanpo",
+      "tone": false,
+      "emoji": false,
+      "expected": "珠峰南坡",
+      "preedit": "zhufengnanpo",
+      "first_candidate": "珠峰南坡",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "dingxia",
+      "tone": false,
+      "emoji": false,
+      "expected": "丁霞",
+      "preedit": "dingxia",
+      "first_candidate": "定下",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "xiejinjianli",
+      "tone": false,
+      "emoji": false,
+      "expected": "写进简历",
+      "preedit": "xiejinjianli",
+      "first_candidate": "写进简历",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "kouqiangzhengjidianhanji",
+      "tone": false,
+      "emoji": false,
+      "expected": "口腔正畸点焊机",
+      "preedit": "kouqiangzhengjidianhanji",
+      "first_candidate": "口腔正畸点焊机",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "qiufengzhen",
+      "tone": false,
+      "emoji": false,
+      "expected": "丘枫镇",
+      "preedit": "qiufengzhen",
+      "first_candidate": "丘枫镇",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yizhicangcong",
+      "tone": false,
+      "emoji": false,
+      "expected": "一之仓聪",
+      "preedit": "yizhicangcong",
+      "first_candidate": "一之仓聪",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "yishangchejiuhuang",
+      "tone": false,
+      "emoji": false,
+      "expected": "一上车就慌",
+      "preedit": "yishangchejiuhuang",
+      "first_candidate": "一上车就慌",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    },
+    {
+      "schema": "terra_pinyin_all",
+      "keys": "=sjx2(0,0,1,0,0,2.2e-10)",
+      "tone": false,
+      "emoji": false,
+      "expected": "1.1e-10",
+      "preedit": "=sjx2(0,0,1,0,0,2.2e-10)〔计算器〕",
+      "first_candidate": "1.1e-10",
+      "matched_comment": "",
+      "commit": null,
+      "passed": true
+    }
+  ],
+  "total": 194,
+  "passed": 194,
+  "baseline_commit": "e805efdd0db875fe1951b17a8eb21a7fa94e431a",
+  "baseline_checks": {
+    "passed": 176,
+    "total": 176
+  },
+  "isolated_checks": {
+    "passed": 194,
+    "total": 194
+  },
+  "deployment": {
+    "started": "2026-12-02T13:46:39.5398686+08:00",
+    "finished": "2026-12-02T13:47:09.8814818+08:00",
+    "exit_code": 0,
+    "backup": "C:\\Users\\ytqi\\AppData\\Roaming\\Rime-backups\\20261202-upstream-134634",
+    "protected": {
+      "weasel.yaml": "42818f4b9687d5c8345094cbb82cdade0e9af6bfa3711a3244c4ec5635da8213",
+      "weasel.custom.yaml": "f939405bbb779495058dd33a236aa2d4db865fa21d59bcaf4dbc146f1137a3bc",
+      "custom_phrase.txt": "cd2b760b6fa19164f47a9b4fb8cd920b59a2a2cdf4d4b668f9263ab102c14bfc",
+      "ihjmerr.png": "2c2ab862fdf470cad7510e7ca43f336fd695ac3667b7cf1b7705af3d75fbcc0a",
+      "preview\\color_scheme_mint_dark_blue.png": "de19dde9aca91c3d03ec741609570dc1b35c321d6aee8ebba790c4b94416bec9",
+      "preview\\color_scheme_mint_dark_green.png": "058caea802c7a7617f655275ccb30b99b993fc5feda5ca8751bcd6f94c3a8f07",
+      "preview\\color_scheme_mint_light_blue.png": "3b0fd9d02e99d1441f7d3f9fdc3e7f3d0c311347837a307d7e5236e72e369a7e",
+      "preview\\color_scheme_mint_light_green.png": "3b8f84c4f02529358692fbf8fe395ba44330da05fc2fa227d5e6e71ad90fc8aa",
+      "preview\\color_scheme_sakura_night.png": "df24e2ddab12441d20d3d83c5b88d886ba16bc67a9420be417155b51dcc89a25",
+      "preview\\color_scheme_sakura_sage.png": "70e3a3de341bfa2755ef45f23a0875898407be2926623b2d86cad9d31d825786",
+      "preview\\color_scheme_yixuan1.png": "10572219cdc40e0ee2b0937a4ac5c132574fcbded90ae3da1d7b4cb17b0be358",
+      "preview\\color_scheme_yixuan2.png": "5923e2b074d4b2e065d4bc20afc876c30703932fcfa05b61f8da3f8f21123464",
+      "preview\\color_scheme_yixuan3.png": "9db72e83c8ae3cdb7beaa03b7e24b216552a4eb1ef5e7221a5cbd18e68ae683f",
+      "preview\\color_scheme_yixuan4.png": "120cd1dd68d1f7d3779ddf106f054ff707e0fadf7c3f6102e80f78ca31d144a7",
+      "preview\\color_scheme_yixuan5.png": "377d6c5644b11c5168d33308af331509edbd66025ded330993a1dade54cdfd96",
+      "preview\\color_scheme_yixuan6.png": "3c042ec041db7312bfa815a5912753122cd536b0ae533fee8f851990dbce88a0"
+    },
+    "server_running": true,
+    "verified_files": 20,
+    "post_cases": 194
+  },
+  "upstreams": {
+    "rime-wanxiang-data": {
+      "head": "92b32292f36285a8ddf98efcfb8b371fddc0b225",
+      "previous": "722eb52b5c233dbe136ffcb3942eee32d02082b4",
+      "commits_since_previous": 48,
+      "url": "https://github.com/amzxyz/rime-wanxiang-data/commit/92b32292f36285a8ddf98efcfb8b371fddc0b225"
+    },
+    "rime-frost": {
+      "head": "ec9de9e701f683620ffb266f017cefb0f8ba877b",
+      "previous": "e2e488c15d70f37569108ef3d5211acc7b61e3ed",
+      "commits_since_previous": 128,
+      "url": "https://github.com/gaboolic/rime-frost/commit/ec9de9e701f683620ffb266f017cefb0f8ba877b"
+    },
+    "rime-ice": {
+      "head": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+      "previous": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+      "commits_since_previous": 0,
+      "url": "https://github.com/iDvel/rime-ice/commit/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
+    },
+    "oh-my-rime": {
+      "head": "f71b73bf45473920250de715b2d082eca554c7ec",
+      "previous": "1d90ca226f6c53dbc74f290de19dbd1c5ea663dd",
+      "commits_since_previous": 19,
+      "url": "https://github.com/Mintimate/oh-my-rime/commit/f71b73bf45473920250de715b2d082eca554c7ec"
+    },
+    "rime-radical-pinyin": {
+      "head": "87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "previous": "87e73d7182916f3db9dbc0b6a4d18a78a775b298",
+      "commits_since_previous": 0,
+      "url": "https://github.com/mirtlecn/rime-radical-pinyin/commit/87e73d7182916f3db9dbc0b6a4d18a78a775b298"
+    },
+    "rime-wanxiang": {
+      "head": "9d644369e4f8757843be3e062630f27230582bfa",
+      "previous": "94603b6d809690f1d45f8eb51548171ced1ea050",
+      "commits_since_previous": 43,
+      "url": "https://github.com/amzxyz/rime-wanxiang/commit/9d644369e4f8757843be3e062630f27230582bfa"
+    }
+  },
+  "dictionaries": [
+    {
+      "path": "dicts/dicts_LMDG/zi.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/zi.dict.yaml",
+      "old_sha256": "3bbc46adeafd920640f4cbb1fc012df30c1af805f1aa23ab7ee25ffe67e044b4",
+      "new_sha256": "df8996a8618eeb1f427982a84c109fa73cd300dcbd64a10694f4bb3e004ca6d6",
+      "before": 51051,
+      "after": 51052,
+      "added": 2,
+      "removed": 1,
+      "fields_changed": 3,
+      "added_examples": [
+        [
+          "㖏",
+          "niè"
+        ],
+        [
+          "鋆",
+          "jūn"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "㖏",
+          "nèi"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 51051
+      },
+      "new_column_counts": {
+        "3": 51052
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/jichu.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/jichu.dict.yaml",
+      "old_sha256": "fd1a6413e4ec5b3d2f0de611bdc9b87dd3dacd477d0c83ead024b9e56da07e4a",
+      "new_sha256": "f135f743e26f5fc1bba788eae89de0137ccfdbdb4aaebb6579d7c71f77745cf2",
+      "before": 1529401,
+      "after": 1558983,
+      "added": 44618,
+      "removed": 15036,
+      "fields_changed": 187,
+      "added_examples": [
+        [
+          "一上电",
+          "yí shàng diàn"
+        ],
+        [
+          "一上车就慌",
+          "yí shàng chē jiù huāng"
+        ],
+        [
+          "一不当心",
+          "yī bù dāng xīn"
+        ],
+        [
+          "一亩钱",
+          "yì mǔ qián"
+        ],
+        [
+          "一人一圈",
+          "yī rén yì quān"
+        ],
+        [
+          "一人高花束",
+          "yì rén gāo huā shù"
+        ],
+        [
+          "一会冷",
+          "yí huì lěng"
+        ],
+        [
+          "一会到",
+          "yí huì dào"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "一下卡了",
+          "yí xià kǎ le"
+        ],
+        [
+          "一下坏了",
+          "yí xià huài le"
+        ],
+        [
+          "一下就懂",
+          "yí xià jiù dǒng"
+        ],
+        [
+          "一下忘了",
+          "yí xià wàng le"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 1529390,
+        "2": 11
+      },
+      "new_column_counts": {
+        "3": 1558972,
+        "2": 11
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/duoyin.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/duoyin.dict.yaml",
+      "old_sha256": "070658a8d5843e034377d6cb1591ae4e099c9b14fd8113a90d8773901f3f9dfd",
+      "new_sha256": "fcc475969416c3889243a0877c67bc922d42944640f216fdcd089dc34c06f158",
+      "before": 4737,
+      "after": 4742,
+      "added": 5,
+      "removed": 0,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "两相",
+          "liǎng xiàng"
+        ],
+        [
+          "卡紧",
+          "kǎ jǐn"
+        ],
+        [
+          "在调",
+          "zài diào"
+        ],
+        [
+          "在调",
+          "zài tiáo"
+        ],
+        [
+          "深得",
+          "shēn dé"
+        ]
+      ],
+      "removed_examples": [],
+      "old_column_counts": {
+        "3": 4737,
+        "2": 2
+      },
+      "new_column_counts": {
+        "3": 4742,
+        "2": 2
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/shici.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/shici.dict.yaml",
+      "old_sha256": "dfe61f18c1f94d7294c57d4ca535b70042ac7474bda4cc383e56ed310e22dd04",
+      "new_sha256": "c9855e2ff4733c9da98cc2add0db2c1f3601250cadd6e372d5eb26a224babe36",
+      "before": 335208,
+      "after": 335208,
+      "added": 213,
+      "removed": 213,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "一言合侯王",
+          "yì yán hé hóu wáng"
+        ],
+        [
+          "一语不中治",
+          "yì yǔ bú zhòng zhì"
+        ],
+        [
+          "不中数与春别离",
+          "bú zhòng shù yǔ chūn bié lí"
+        ],
+        [
+          "不中梁柱",
+          "bú zhòng liáng zhù"
+        ],
+        [
+          "不及小相得",
+          "bù jí xiǎo xiāng dé"
+        ],
+        [
+          "不献玄都永日闲",
+          "bù xiàn xuán dū yǒng rì xián"
+        ],
+        [
+          "不道君相覆",
+          "bú dào jūn xiàng fù"
+        ],
+        [
+          "与君相从知几日",
+          "yǔ jūn xiàng cóng zhī jǐ rì"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "一言合侯王",
+          "yì yán hé hòu wáng"
+        ],
+        [
+          "一语不中治",
+          "yì yǔ bù zhōng zhì"
+        ],
+        [
+          "不中数与春别离",
+          "bù zhōng shù yǔ chūn bié lí"
+        ],
+        [
+          "不中梁柱",
+          "bù zhōng liáng zhù"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 335208
+      },
+      "new_column_counts": {
+        "3": 335208
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/mingren.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/mingren.dict.yaml",
+      "old_sha256": "537349a3d91cb646c1c01645e504d02a3c2d341f88750face7d69bfa946b7ade",
+      "new_sha256": "3e32216d9c6433d13c563efd90f7fd0df4a39295f17631981d5837aa10606ebb",
+      "before": 22130,
+      "after": 22281,
+      "added": 169,
+      "removed": 18,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "丁霞",
+          "dīng xiá"
+        ],
+        [
+          "亚马尔",
+          "yà mǎ ěr"
+        ],
+        [
+          "伊萨克",
+          "yī sà kè"
+        ],
+        [
+          "何冰娇",
+          "hé bīng jiāo"
+        ],
+        [
+          "假日哥",
+          "jià rì gē"
+        ],
+        [
+          "冯坤",
+          "féng kūn"
+        ],
+        [
+          "冯彦哲",
+          "féng yàn zhé"
+        ],
+        [
+          "刁琳宇",
+          "diāo lín yǔ"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "冯诺伊曼",
+          "féng nuò yī màn"
+        ],
+        [
+          "盖乌斯",
+          "gě wū sī"
+        ],
+        [
+          "盖伊",
+          "gě yī"
+        ],
+        [
+          "盖伦特",
+          "gě lún tè"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 22129,
+        "2": 1
+      },
+      "new_column_counts": {
+        "3": 22280,
+        "2": 1
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/yiren.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/yiren.dict.yaml",
+      "old_sha256": "67eae80c86c06332d3e5a77c8382813190db8fcf12073a1d34a317bfc4331d41",
+      "new_sha256": "807d72173876015cf44c6c527f1fd4aae70ad232811b00e84123ccd3079fbead",
+      "before": 14441,
+      "after": 14441,
+      "added": 16,
+      "removed": 16,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "仁后真耶子",
+          "rén hòu zhēn yé zǐ"
+        ],
+        [
+          "仁科沙也加",
+          "rén kē shā yě jiā"
+        ],
+        [
+          "玄觞",
+          "xuán shāng"
+        ],
+        [
+          "盖丽丽",
+          "gài lì lì"
+        ],
+        [
+          "盖克",
+          "gài kè"
+        ],
+        [
+          "盖勒特",
+          "gài lè tè"
+        ],
+        [
+          "盖博",
+          "gài bó"
+        ],
+        [
+          "盖叫天",
+          "gài jiào tiān"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "孙雯",
+          "sūn wén"
+        ],
+        [
+          "朱婷",
+          "zhū tíng"
+        ],
+        [
+          "朱熹",
+          "zhū xī"
+        ],
+        [
+          "林丹",
+          "lín dān"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 14441
+      },
+      "new_column_counts": {
+        "3": 14441
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/diming.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/diming.dict.yaml",
+      "old_sha256": "aa7270ac864975afb77c38cd17010003d872c4ac896df679587845ff4520e82a",
+      "new_sha256": "36ce6276336851eb258f42b52787eb6e826e7052d4b917921960dcb47fa49545",
+      "before": 89415,
+      "after": 89415,
+      "added": 19,
+      "removed": 19,
+      "fields_changed": 1,
+      "added_examples": [
+        [
+          "佛爷洞乡",
+          "fó ye dòng xiāng"
+        ],
+        [
+          "侯王庄村",
+          "hóu wáng zhuāng cūn"
+        ],
+        [
+          "南磨房乡",
+          "nán mò fáng xiāng"
+        ],
+        [
+          "南磨房地区",
+          "nán mò fáng dì qū"
+        ],
+        [
+          "大长山岛",
+          "dà cháng shān dǎo"
+        ],
+        [
+          "大长山岛镇",
+          "dà cháng shān dǎo zhèn"
+        ],
+        [
+          "成都市武侯区",
+          "chéng dū shì wǔ hóu qū"
+        ],
+        [
+          "成都武侯",
+          "chéng dū wǔ hóu"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "佛爷洞乡",
+          "fó yé dòng xiāng"
+        ],
+        [
+          "侯王庄村",
+          "hòu wáng zhuāng cūn"
+        ],
+        [
+          "南磨房乡",
+          "nán mó fáng xiāng"
+        ],
+        [
+          "南磨房地区",
+          "nán mó fáng dì qū"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 89412,
+        "2": 3
+      },
+      "new_column_counts": {
+        "3": 89412,
+        "2": 3
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/huaxue.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/huaxue.dict.yaml",
+      "old_sha256": "36e849457fdfde9b4544fb28fede96037b4670b9695a6bb2fba1cf33d53c574d",
+      "new_sha256": "eceb7cb15df0c7fef86fbf85398c3a72a5663f84d0a8c2533ab5d22bcaf2809c",
+      "before": 33091,
+      "after": 33091,
+      "added": 3,
+      "removed": 3,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "单相分散系统",
+          "dān xiàng fēn sǎn xì tǒng"
+        ],
+        [
+          "铸模的强化剂",
+          "zhù mú de qiáng huà jì"
+        ],
+        [
+          "铸模的润滑剂",
+          "zhù mú de rùn huá jì"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "单相分散系统",
+          "dān xiāng fēn sàn xì tǒng"
+        ],
+        [
+          "铸模的强化剂",
+          "zhù mó de qiáng huà jì"
+        ],
+        [
+          "铸模的润滑剂",
+          "zhù mó de rùn huá jì"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 33091
+      },
+      "new_column_counts": {
+        "3": 33091
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/yaopin.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/yaopin.dict.yaml",
+      "old_sha256": "6c608577d9592a703dc0d1ca2c3e44a0b7f0e932dddfc53378614dd1f984f722",
+      "new_sha256": "2e5d78d622d144f6b25c227f3f5319347885b92d0193160c10184ddc42b48017",
+      "before": 19924,
+      "after": 19924,
+      "added": 4,
+      "removed": 4,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "三相避孕片",
+          "sān xiàng bì yùn piàn"
+        ],
+        [
+          "二相气雾剂气相",
+          "èr xiàng qì wù jì qì xiàng"
+        ],
+        [
+          "孕二烯酮三相片",
+          "yùn èr xī tóng sān xiàng piàn"
+        ],
+        [
+          "诺孕酯三相片",
+          "nuò yùn zhǐ sān xiàng piàn"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "三相避孕片",
+          "sān xiāng bì yùn piàn"
+        ],
+        [
+          "二相气雾剂气相",
+          "èr xiāng qì wù jì qì xiàng"
+        ],
+        [
+          "孕二烯酮三相片",
+          "yùn èr xī tóng sān xiāng piàn"
+        ],
+        [
+          "诺孕酯三相片",
+          "nuò yùn zhǐ sān xiāng piàn"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 19924
+      },
+      "new_column_counts": {
+        "3": 19929
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/yixue.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/yixue.dict.yaml",
+      "old_sha256": "ee086c743077522859d84a45c241be1461ad11ce4c9a22734edde3fd7d24009a",
+      "new_sha256": "43813cad8145c2aa410304cbd16ce2dab938643697d9876570e669436150888e",
+      "before": 21408,
+      "after": 21426,
+      "added": 21,
+      "removed": 3,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "口腔体腔摄影机",
+          "kǒu qiāng tǐ qiāng shè yǐng jī"
+        ],
+        [
+          "口腔关节病治疗",
+          "kǒu qiāng guān jié bìng zhì liáo"
+        ],
+        [
+          "口腔正畸点焊机",
+          "kǒu qiāng zhèng jī diǎn hàn jī"
+        ],
+        [
+          "口腔线一次成像",
+          "kǒu qiāng xiàn yí cì chéng xiàng"
+        ],
+        [
+          "口腔解剖生理学",
+          "kǒu qiāng jiě pōu shēng lǐ xué"
+        ],
+        [
+          "口腔颌面解剖学",
+          "kǒu qiāng hé miàn jiě pōu xué"
+        ],
+        [
+          "口腔麻醉注射器",
+          "kǒu qiāng má zuì zhù shè qì"
+        ],
+        [
+          "君相火动证",
+          "jūn xiàng huǒ dòng zhèng"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "君相火动证",
+          "jūn xiāng huǒ dòng zhèng"
+        ],
+        [
+          "君相火旺证",
+          "jūn xiāng huǒ wàng zhèng"
+        ],
+        [
+          "骨三相显像",
+          "gǔ sān xiāng xiǎn xiàng"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 21408
+      },
+      "new_column_counts": {
+        "3": 21426
+      }
+    },
+    {
+      "path": "dicts/dicts_LMDG/wuzhong.dict.yaml",
+      "upstream": "rime-wanxiang-data",
+      "source": "dicts/wuzhong.dict.yaml",
+      "old_sha256": "8213d3ebd8e4d27ca1db735c72910aa10adb60e268e9a3ae4731250c58f5a664",
+      "new_sha256": "d39f094a902fd34b2db23d5c7934dacfc6653bedd2c2f9c7a7a61269cc952b01",
+      "before": 66327,
+      "after": 66321,
+      "added": 11,
+      "removed": 17,
+      "fields_changed": 2,
+      "added_examples": [
+        [
+          "多刺菊石兽",
+          "duō cì jú shí shòu"
+        ],
+        [
+          "峨眉假铁秆草",
+          "é méi jiǎ tiě gǎn cǎo"
+        ],
+        [
+          "峨眉华溪蟹",
+          "é méi huá xī xiè"
+        ],
+        [
+          "峨眉山地盾",
+          "é méi shān dì dùn"
+        ],
+        [
+          "峨眉马先蒿",
+          "é méi mǎ xiān hāo"
+        ],
+        [
+          "峨眉龙",
+          "é méi lóng"
+        ],
+        [
+          "曲颈龟亚目",
+          "qū jǐng guī yà mù"
+        ],
+        [
+          "毛氏峨眉龙",
+          "máo shì é méi lóng"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "厌氧杆菌",
+          "yàn yǎng gǎn jūn"
+        ],
+        [
+          "厌氧生物",
+          "yàn yǎng shēng wù"
+        ],
+        [
+          "厌氧真菌",
+          "yàn yǎng zhēn jūn"
+        ],
+        [
+          "厌氧细菌",
+          "yàn yǎng xì jūn"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 66327,
+        "2": 2
+      },
+      "new_column_counts": {
+        "3": 66319,
+        "2": 2
+      }
+    },
+    {
+      "path": "dicts/cn_dicts_cell/place.dict.yaml",
+      "upstream": "rime-frost",
+      "source": "cn_dicts_cell/place.dict.yaml",
+      "old_sha256": "2d88e34c6a137249dafcae9e6983988eba1a2e329cf1c1da48b42a9e43b4dded",
+      "new_sha256": "33d75de0d16122261adf7ae3d40974b2007ebf3ce7945532fb4a5bc8f69bc2e1",
+      "before": 6396,
+      "after": 6428,
+      "added": 32,
+      "removed": 0,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "丘枫镇",
+          "qiu feng zhen"
+        ],
+        [
+          "伊苏斯",
+          "yi su si"
+        ],
+        [
+          "凯斯西储",
+          "kai si xi chu"
+        ],
+        [
+          "加那利",
+          "jia na li"
+        ],
+        [
+          "努曼诺尔",
+          "nu man nuo er"
+        ],
+        [
+          "天井关",
+          "tian jing guan"
+        ],
+        [
+          "宾州州立",
+          "bin zhou zhou li"
+        ],
+        [
+          "巴托尼亚",
+          "ba tuo ni ya"
+        ]
+      ],
+      "removed_examples": [],
+      "old_column_counts": {
+        "3": 6396
+      },
+      "new_column_counts": {
+        "3": 6428
+      }
+    },
+    {
+      "path": "dicts/cn_dicts_cell/name.dict.yaml",
+      "upstream": "rime-frost",
+      "source": "cn_dicts_cell/name.dict.yaml",
+      "old_sha256": "a022af31c5ab2d86ba2e672f4d8c112debe664bc4819e8630e996178ef0c9f4a",
+      "new_sha256": "6d4e4decdec74b68ccb0d5b459444a191e1061b25058f4e15382ef92f129e9f7",
+      "before": 1353,
+      "after": 1742,
+      "added": 412,
+      "removed": 23,
+      "fields_changed": 373,
+      "added_examples": [
+        [
+          "一之仓聪",
+          "yi zhi cang cong"
+        ],
+        [
+          "丁修",
+          "ding xiu"
+        ],
+        [
+          "丁善玺",
+          "ding shan xi"
+        ],
+        [
+          "丁奕可",
+          "ding yi ke"
+        ],
+        [
+          "丁蟹",
+          "ding xie"
+        ],
+        [
+          "七海",
+          "qi hai"
+        ],
+        [
+          "丘比",
+          "qiu bi"
+        ],
+        [
+          "严柳晴",
+          "yan liu qing"
+        ]
+      ],
+      "removed_examples": [
+        [
+          "一之仓聪",
+          "ichinokura satoshi"
+        ],
+        [
+          "光田康典",
+          "mitsuda yasunori"
+        ],
+        [
+          "冲野洋子",
+          "okino yoko"
+        ],
+        [
+          "原濑京子",
+          "harase kyoko"
+        ]
+      ],
+      "old_column_counts": {
+        "3": 1353
+      },
+      "new_column_counts": {
+        "3": 1742
+      }
+    },
+    {
+      "path": "dicts/cn_dicts_cell/composite.dict.yaml",
+      "upstream": "rime-frost",
+      "source": "cn_dicts_cell/composite.dict.yaml",
+      "old_sha256": "d8dfdf6c6dde1c45aa0b7c1a0eb7592ccd2e60919a7f73dde4c59123ed5d989d",
+      "new_sha256": "504a05a972750055ee0d3d00a82aaff62249ab8dde0cb95116cf38bfd9ed7f7f",
+      "before": 622481,
+      "after": 622519,
+      "added": 38,
+      "removed": 0,
+      "fields_changed": 0,
+      "added_examples": [
+        [
+          "乘以税率",
+          "cheng yi shui lv"
+        ],
+        [
+          "侧面反映",
+          "ce mian fan ying"
+        ],
+        [
+          "写进简历",
+          "xie jin jian li"
+        ],
+        [
+          "凶手作案",
+          "xiong shou zuo an"
+        ],
+        [
+          "卡片领取",
+          "ka pian ling qu"
+        ],
+        [
+          "厚厚一沓",
+          "hou hou yi da"
+        ],
+        [
+          "双手沾满",
+          "shuang shou zhan man"
+        ],
+        [
+          "成没成",
+          "cheng mei cheng"
+        ]
+      ],
+      "removed_examples": [],
+      "old_column_counts": {
+        "3": 622481
+      },
+      "new_column_counts": {
+        "3": 622519
+      }
+    }
+  ],
+  "lua": [
+    {
+      "path": "lua/pin_cand_filter.lua",
+      "upstream": "rime-frost",
+      "source": "lua/pin_cand_filter.lua",
+      "old_sha256": "e4a7338adac427144d6d4a333f158646fa482bfc1999832109838b83e56e2783",
+      "new_sha256": "0ba992d7826825c42d56e9465b4a831488919472fbf426f7805e7953e7ef1fbe",
+      "note": "ported"
+    },
+    {
+      "path": "lua/aux_lookup_filter.lua",
+      "upstream": "rime-frost",
+      "source": "lua/aux_lookup_filter.lua",
+      "old_sha256": "f7479680a15e5f63b88fe85316ff632a8be057f6e8885642caa85617812904dc",
+      "new_sha256": "99478fa3c93be8c438f0eed49a6cef0d7bffcb108219f44587c96fffca517ce0",
+      "note": "exact"
+    },
+    {
+      "path": "lua/select_character.lua",
+      "upstream": "rime-frost",
+      "source": "lua/select_character.lua",
+      "old_sha256": "2cc6c672e07c0a9209610ec87415363d072d9dd0775bf60de4ee22acd04da0e5",
+      "new_sha256": "8a92890875f95b261bb1adacc55a7054e71b11ab1ebb95263084ad729cdb94d9",
+      "note": "ported"
+    },
+    {
+      "path": "lua/corrector.lua",
+      "upstream": "oh-my-rime",
+      "source": "lua/corrector_filter.lua",
+      "old_sha256": "334157c649dcd820c613a8e3d63a06d366bc7e436bbfded7357bbfeed5275db1",
+      "new_sha256": "4662ca6e874c3e3d2448060a86470bf2d0144f4cafacace4e52b34e03aa1dd22",
+      "note": "ported"
+    },
+    {
+      "path": "lua/mint_calculator_translator.lua",
+      "upstream": "oh-my-rime",
+      "source": "lua/mint_calculator_translator.lua",
+      "old_sha256": "adeb4afc8ac47c4f4a7172c5220969b074d8fd53cdc75229cc04add94d7065b8",
+      "new_sha256": "d1a502526304b9adfefe355db4628896270612fd650a2152494e8616bdf28f9c",
+      "note": "ported"
+    }
+  ],
+  "model": {
+    "old_sha256": "3457b69f5fe0fc4f5d211c878bbfa2e2361b90639952c9845c8e31e9d047cde6",
+    "old_size": 418071596,
+    "asset": {
+      "id": 763629573,
+      "name": "wanxiang-lts-zh-hans.gram",
+      "size": 390786092,
+      "updated_at": "2026-11-18T14:05:43Z",
+      "digest": "sha256:e9ddd501b7d536bc5ea1346f8f900ae49a719a05be349e0a17cb27e717143ca5",
+      "browser_download_url": "https://github.com/amzxyz/rime-wanxiang-data/releases/download/LTS/wanxiang-lts-zh-hans.gram"
+    }
+  },
+  "imports_per_main_dictionary": 39,
+  "isolated_build_log": {
+    "warnings": 245,
+    "errors": 0,
+    "duplicate_words": 236,
+    "encode_failures": 0,
+    "model_loaded": true,
+    "schemas_six_ok": true
+  },
+  "deployed_input_log": {
+    "warnings": 1,
+    "errors": 0,
+    "duplicate_words": 0,
+    "encode_failures": 0,
+    "model_loaded": true,
+    "schemas_six_ok": false
+  },
+  "archive": {
+    "path": "C:\\Users\\ytqi\\Downloads\\Rime-update-2026-12-02.zip",
+    "entries": 20,
+    "size": 389016500,
+    "sha256": "3e387341beb5d05f13e08b4d0787cbc00b52e262fbde96549967b9939897e29d",
+    "all_entry_sha256_verified": true
+  },
+  "isolated_first_attempt": {
+    "passed": 188,
+    "total": 194,
+    "note": "4 expected comment changes for 一下就懂, generated sentence instead of upstream dictionary word; 2 calculator inputs exceeded spelling length. Retested expected comment, rank and tone; shortened expression is mathematically identical."
+  },
+  "lua_tests": [
+    "frost pin_cand_filter",
+    "frost aux_lookup_filter",
+    "select_character: no menu / no selected candidate"
+  ],
+  "comparison": [
+    [
+      "dicts/dicts_LMDG/zi.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/zi.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/jichu.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/jichu.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/duoyin.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/duoyin.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/mixed.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/mixed.dict.yaml",
+      true
+    ],
+    [
+      "dicts/dicts_LMDG/cuoyin.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/cuoyin.dict.yaml",
+      true
+    ],
+    [
+      "dicts/dicts_LMDG/shici.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/shici.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/mingren.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/mingren.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/yiren.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/yiren.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/diming.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/diming.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/huaxue.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/huaxue.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/yaopin.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/yaopin.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/yixue.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/yixue.dict.yaml",
+      false
+    ],
+    [
+      "dicts/dicts_LMDG/wuzhong.dict.yaml",
+      "rime-wanxiang-data",
+      "dicts/wuzhong.dict.yaml",
+      false
+    ],
+    [
+      "dicts/cn_dicts_cell/food.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/food.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/sport.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/sport.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/media.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/media.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/game.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/game.dict.yaml",
+      false
+    ],
+    [
+      "dicts/cn_dicts_cell/exthot.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/exthot.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/animal.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/animal.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/idiom.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/idiom.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/shulihua.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/shulihua.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/computer.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/computer.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/medication.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/medication.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/industry_product.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/industry_product.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/inputmethod.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/inputmethod.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/chess.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/chess.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/chess2.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/chess2.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/music.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/music.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/history.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/history.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/place.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/place.dict.yaml",
+      false
+    ],
+    [
+      "dicts/cn_dicts_cell/geography.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/geography.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/name.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/name.dict.yaml",
+      false
+    ],
+    [
+      "dicts/cn_dicts_cell/name2.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/name2.dict.yaml",
+      true
+    ],
+    [
+      "dicts/cn_dicts_cell/composite.dict.yaml",
+      "rime-frost",
+      "cn_dicts_cell/composite.dict.yaml",
+      false
+    ],
+    [
+      "dicts/en_dicts/en.dict.yaml",
+      "rime-ice",
+      "en_dicts/en.dict.yaml",
+      true
+    ],
+    [
+      "dicts/en_dicts/en_ext.dict.yaml",
+      "rime-ice",
+      "en_dicts/en_ext.dict.yaml",
+      true
+    ],
+    [
+      "opencc/emoji.txt",
+      "rime-ice",
+      "opencc/emoji.txt",
+      true
+    ],
+    [
+      "opencc/others.txt",
+      "rime-ice",
+      "opencc/others.txt",
+      true
+    ]
+  ]
+}
