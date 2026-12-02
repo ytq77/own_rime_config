@@ -21,12 +21,13 @@ function select.func(key, env)
 
     if
         not key:release()
-        and (context:is_composing() or context:has_menu())
+        and context:has_menu()
         and (env.first_key or env.last_key)
     then
         local input = context.input
         local selected_candidate = context:get_selected_candidate()
-        selected_candidate = selected_candidate and selected_candidate.text or input
+        if not selected_candidate then return 2 end
+        selected_candidate = selected_candidate.text
 
         local selected_char
         if (key:repr() == env.first_key) then

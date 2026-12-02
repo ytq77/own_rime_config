@@ -157,6 +157,8 @@ end
 local function fn(n)
     -- 将数字转换为字符串以便处理
     local s = tostring(n)
+    -- 指数末尾的零不是小数尾零，不能删除。
+    if s:find("[eE]") then return n end
     -- 查找小数点的位置
     local i = string.find(s, "%.")
     if i == nil then
@@ -182,6 +184,7 @@ end
 local function fs(n)
     -- 将数字转换为字符串以便处理
     local s = tostring(n)
+    if s:find("[eE]") then return n end
     -- 查找小数点的位置
     local i = string.find(s, "%.")
     if i == nil then

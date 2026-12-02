@@ -28,8 +28,10 @@ local tone_map = {
     ["ń"] = "n", ["ň"] = "n", ["ǹ"] = "n", ["ḿ"] = "m",
 }
 
+-- LuaJIT 的模式串不能内嵌 NUL；%z 与 utf8.charpattern 的零字节等价。
+local utf8_char = "[%z\1-\127\194-\244][\128-\191]*"
 local function compact_code(code)
-    return (code:gsub(utf8.charpattern, function(char)
+    return (code:gsub(utf8_char, function(char)
         return tone_map[char] or char
     end):gsub("[ '`1-5]", ""))
 end
