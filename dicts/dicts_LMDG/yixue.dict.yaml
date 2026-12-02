@@ -2440,7 +2440,7 @@ sort: by_weight
 骨软骨瘤病	gǔ ruǎn gǔ liú bìng	10
 骨软骨瘤症	gǔ ruǎn gǔ liú zhèng	10
 骨软骨肉瘤	gǔ ruǎn gǔ ròu liú	10
-骨三相显像	gǔ sān xiāng xiǎn xiàng	10
+骨三相显像	gǔ sān xiàng xiǎn xiàng	10
 股疝伴坏疽	gǔ shàn bàn huài jū	10
 骨闪烁测量	gǔ shǎn shuò cè liáng	10
 股疝修补术	gǔ shàn xiū bǔ shù	10
@@ -3920,8 +3920,8 @@ sort: by_weight
 菌斑和牙石	jūn bān hé yá shí	10
 菌斑显示剂	jūn bān xiǎn shì jì	10
 皲皮裂皮肤	jūn pí liè pí fū	10
-君相火动证	jūn xiāng huǒ dòng zhèng	10
-君相火旺证	jūn xiāng huǒ wàng zhèng	10
+君相火动证	jūn xiàng huǒ dòng zhèng	10
+君相火旺证	jūn xiàng huǒ wàng zhèng	10
 均质性白斑	jūn zhì xìng bái bān	10
 菌状导尿管	jūn zhuàng dǎo niào guǎn	10
 卡爱二氏瓣	kǎ ài èr shì bàn	10
@@ -16886,18 +16886,29 @@ sort: by_weight
 肛肠病混合痔病	gāng cháng bìng hùn hé zhì bìng	10
 肛管皮肤移植术	gāng guǎn pí fū yí zhí shù	10
 肛管缺损修补术	gāng guǎn quē sǔn xiū bǔ shù	10
+肛括约肌撕裂伤	gāng kuò yuē jī sī liè shāng	10
+肛门闭锁会阴瘘	gāng mén bì suǒ huì yīn lòu	10
 肛门闭锁减压术	gāng mén bì suǒ jiǎn yā shù	10
+肛门闭锁尿道瘘	gāng mén bì suǒ niào dào lòu	10
+肛门闭锁前庭瘘	gāng mén bì suǒ qián tíng lòu	10
 肛门闭锁修复术	gāng mén bì suǒ xiū fù shù	10
+肛门闭锁阴道瘘	gāng mén bì suǒ yīn dào lòu	10
 肛门病损切除术	gāng mén bìng sǔn qiē chú shù	10
 肛门隔膜切开术	gāng mén gé mó qiē kāi shù	10
 肛门活组织检查	gāng mén huó zǔ zhī jiǎn chá	10
+肛门及外生殖器	gāng mén jí wài shēng zhí qì	10
+肛门括约肌失禁	gāng mén kuò yuē jī shī jìn	10
+肛门括约肌松驰	gāng mén kuò yuē jī sōng chí	10
 肛门裂伤缝合术	gāng mén liè shāng féng hé shù	10
+肛门淋菌球感染	gāng mén lín jùn qiú gǎn rǎn	10
 肛门瘘管闭合术	gāng mén lòu guǎn bì hé shù	10
+肛门内外括约肌	gāng mén nèi wài kuò yuē jī	10
 肛门内痔枯痔术	gāng mén nèi zhì kū zhì shù	10
 肛门旁皮下脓肿	gāng mén páng pí xià nóng zhǒng	10
 肛门皮肤原位癌	gāng mén pí fū yuán wèi ái	10
 肛门生殖器疱疹	gāng mén shēng zhí qì pào zhěn	10
 肛门脱垂复位术	gāng mén tuō chuí fù wèi shù	10
+肛门衣原体感染	gāng mén yī yuán tǐ gǎn rǎn	10
 肛门肿瘤切除术	gāng mén zhǒng liú qiē chú shù	10
 肛门肿物切除术	gāng mén zhǒng wù qiē chú shù	10
 肛旁窦道切除术	gāng páng dòu dào qiē chú shù	10
@@ -18101,9 +18112,13 @@ sort: by_weight
 口腔病害切除术	kǒu qiāng bìng hài qiē chú shù	10
 口腔病损切除术	kǒu qiāng bìng sǔn qiē chú shù	10
 口腔关节病检查	kǒu qiāng guān jié bìng jiǎn chá	10
+口腔关节病治疗	kǒu qiāng guān jié bìng zhì liáo	10
 口腔颌面部囊肿	kǒu qiāng hé miàn bù náng zhǒng	10
 口腔颌面部肿瘤	kǒu qiāng hé miàn bù zhǒng liú	10
+口腔颌面解剖学	kǒu qiāng hé miàn jiě pōu xué	10
+口腔解剖生理学	kǒu qiāng jiě pōu shēng lǐ xué	10
 口腔开放性伤口	kǒu qiāng kāi fàng xìng shāng kǒu	10
+口腔麻醉注射器	kǒu qiāng má zuì zhù shè qì	10
 口腔囊肿摘除术	kǒu qiāng náng zhǒng zhāi chú shù	10
 口腔内淋巴管瘤	kǒu qiāng nèi lín bā guǎn liú	10
 口腔黏膜白斑病	kǒu qiāng nián mó bái bān bìng	10
@@ -18112,7 +18127,10 @@ sort: by_weight
 口腔黏膜移植术	kǒu qiāng nián mó yí zhí shù	10
 口腔黏液腺囊肿	kǒu qiāng nián yè xiàn náng zhǒng	10
 口腔前庭成形术	kǒu qiāng qián tíng chéng xíng shù	10
+口腔体腔摄影机	kǒu qiāng tǐ qiāng shè yǐng jī	10
+口腔线一次成像	kǒu qiāng xiàn yí cì chéng xiàng	10
 口腔异物取出术	kǒu qiāng yì wù qǔ chū shù	10
+口腔正畸点焊机	kǒu qiāng zhèng jī diǎn hàn jī	10
 口下颌耳综合征	kǒu xià hé ěr zōng hé zhēng	10
 库阿加莱综合征	kù ā jiā lái zōng hé zhēng	10
 库波史三氏手术	kù bō shǐ sān shì shǒu shù	10
